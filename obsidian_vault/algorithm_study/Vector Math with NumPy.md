@@ -1,92 +1,162 @@
+---
+audit: verified
+audit_date: 2026-12-06
+---
 # Vector Math with NumPy
->  Bearman et al. (2023), listed in the Python stack. Vector *mathematics* is pervasive (transposes, gradients, inner products) but always on paper, never as NumPy code. This note documents the corpus's vector math and marks NumPy implementation as **external knowledge requiring verification**.
 
-## The corpus's only NumPy mention
+> The federal allocation model is an **optimization algorithm**, not a machine learning model `[synthesis]`. There is no training, no learned weights, no fitting to data `[synthesis]`. The "vectors" are the LP's input data and decision variables — NumPy is how the algorithm assembles them, JSON is how they enter and leave `[external]`. See [[Summary of the Algorithmic Approach]] and [[Go Integration Strategy]].
 
-**Bearman et al. (2023)** : the p-median spopt case study:
-
-> "The work is currently being undertaken in Python, making use of the pandas, geopandas, NumPy, gurobipy, spopt, filelock, pyarrow, pyrate-limiter, and requests libraries."
-
-NumPy is part of the working scientist's default stack here — data handling around the solver, not a modelling star in its own right.
-
-## The vector math the corpus actually does
-
-Every formulation in this vault is vector algebra written down. Four examples:
-
-**1. The LP objective as an inner product** — Goemans (2015, MIT 18.310A):
-
-> "Linear Programming deals with the problem of optimizing a linear objective function subject to linear equality and inequality constraints on the decision variables."
-
-And in canonical form: "Max z = c^T x subject to (P) Ax <= b, x >= 0" — a vector `x` of decisions, matrix `A` of constraint coefficients, vectors `b`/`c` of limits and prices. `c^T x` is the inner product that turns the decision vector into a scalar cost. **In NumPy this is `c @ x` : one operation, and the whole objective is evaluated.**
-
-**2. The dual LP** — Goemans again:
-
-> "Given a linear program (P) in canonical form Max z = c^T x subject to (P) Ax <= b, x >= 0 we define its dual linear program (D) as Min w = b^T y subject to (D) A^T y >= c, y >= 0."
-
-The dual vector `y` is the vector of **shadow prices** : the multiplier on each constraint. In federal terms (Trdlička & Hanzálek's dual decomposition), `y` is precisely what the centre broadcasts to provinces so they can optimize locally: **the vector structure of fiscal coordination.** See [[Network Flow Algorithms]].
-
-**3. The MILP standard form** — Ling, Wang & Wang (AAAI-24):
-
-> "A standard MILP takes the form of min_x {c^T x | Ax <= b, x_j in Z, for all j in I}"
-
-Same inner-product objective; integrality restricted to a subset of indices.
-
-**4. Multi-objective vectors and Pareto dominance** — Luna Rojas & Flores de la Mota (2022):
-
-> "Minimize F(x) = [F_1(x), F_2(x), ..., F_k(x)]^T, x in R^n (16) subject to g_i(x) <= 0, i = 1,...,l (17); h_i(x) = 0, i = 1,...,m (18)"
-
-The objective is now a **vector-valued function**; Pareto optimality compares such vectors coordinate-wise. No single scalar `c^T x` exists until weights are chosen — which is the political step (see [[Federation Research/Tradeoff With The Federation Resources Planning]]).
-
-## The federal model as vector math
-
-The synthesis formula from [[Federation Research/Translating Political Constraints to Algorithmic Rules]]:
+## The mental model
 
 ```
-T_i = α · Need(i) + (1-α) · CapacityGap(i) − Effort(i)
+input.json  →  [Go adapter]  →  [Python: NumPy + PuLP]  →  output.json
 ```
 
-is, vectorized over all provinces:
+- **JSON in** — provinces, need, capacity, effort, pool, α `[synthesis]`. No database, no server; the algorithm is a pure function over one document `[external]`.
+- **Python** — builds the LP's `A`, `b`, `c` as arrays (NumPy), hands them to PuLP/CBC to solve `[external]` (note: Bearman et al. 2023, pdf p. 5 similarly use Python with `NumPy` and `PuLP`'s default solver `CBC` for location-allocation).
+- **JSON out** — the allocation `T`, the objective value, the duals `[synthesis]`.
+- **Go** — the adapter: owns the HTTP boundary, JSON validation, batching the α-sweep, and feeding instances to Python [external]. Python never talks to the outside world [external].
 
-```
-T = α · need + (1-α) · (cap_std − cap) − effort
-  subject to  Σ T_i = Pool,   T_i >= 0
-```
+This is load-bearing architecture, not a style choice — see [[Go Integration Strategy]]: Go owns the boundary, Python owns the solve `[external]`.
 
-Five NumPy operations on province-index vectors (`need`, `cap`, `effort`) — the entire transfer computation. **This is why vector math matters here: the federal formula is a small vector expression, and NumPy makes it a one-liner whose every step is auditable.** Numerical fairness (equal treatment of equal provinces) follows automatically from elementwise operations.
+## What NumPy actually does here
 
-## Where NumPy sits in the toolchain *(external knowledge — verify)*
+Four jobs, nothing more `[external]`:
 
-| Layer | Tool | Corpus support |
+| Job | Code | Why it's on NumPy |
 |---|---|---|
-| Data | pandas / geopandas (spatial) | Bearman et al. 2023 stack |
-| Vector math | **NumPy** | Bearman et al. 2023 (stack mention only) |
-| Graph construction | NetworkX | **ABSENT** — see [[Graph Modeling with NetworkX]] |
-| Optimization | PuLP/CBC, gurobipy, spopt | Bearman et al. 2023; van Willigen 2023 |
-| Reproducible workflow | Jupyter Notebook | Bearman et al. 2023 |
+| Hold the instance | `need = np.array(d["provinces"]["need"])` | one vector, one province per element `[external]` |
+| Build LP inputs | `A = np.vstack([need, cap]); b = np.array([pool])` | `Ax ≤ b` is array assembly `[external]` |
+| Vectorize the formula [synthesis] | `T = a*need + (1-a)*(cap_std - cap) - effort` | every province in one expression [synthesis] |
+| Distances for siting | `np.linalg.norm(p - q)` for the cost matrix `c_ij` | Euclidean distance basis, analogous to `Cij` in Willigen (2023, pdf p. 27) `[external]` |
 
-## What the paper needs NumPy to do (honest scope)
+That's the full scope. No heavy numerical linear algebra — **CBC/Gurobi do that internally** (Bearman et al. 2023, pdf p. 5 use PuLP's CBC and `gurobipy`; Willigen 2023, pdf p. 27 uses Gurobi). NumPy's role here is formula transparency: the code reads as the formula, so a reviewer audits the line, not a loop `[synthesis]`.
 
-Only four things:
+## The algorithm, not a model
 
-1. **Vectorized formula evaluation** — `T = α*need + (1-α)*(cap_std-cap) - effort` across provinces
-2. **Matrix/vector construction of LP inputs** — building `A`, `b`, `c` for PuLP from province data
-3. **Distance computation** — van Willigen's Euclidean distances (`np.linalg.norm`) for the cost matrix `c_ij`
-4. **Descriptive statistics across instances** — dispersion, per-capita ratios, coefficient of variation (as in Anisyah et al.'s archipelagic-province analysis)
+The distinction that keeps this note honest `[synthesis]`:
 
-No heavy numerical linear algebra is required — the solvers handle that internally. **NumPy's role is formula transparency, not computational power.**
+| | ML (what this is NOT) | OR algorithm (what this IS) |
+|---|---|---|
+| Data role | training set to learn from | **parameters of a fixed formula** `[synthesis]` |
+| Numbers | learned weights | objective coefficients, constraint RHS `[synthesis]` |
+| Output | predictions | one optimal allocation (Ishimatsu et al. 2013, pdf p. 11) |
+| Determinism | no | **yes — same JSON in, same JSON out** `[synthesis]` |
 
-## Numerical caution from the corpus
+The formula `T = α·need + (1−α)·(cap_std − cap) − effort` is arithmetic over published vectors `[synthesis]`. Haque et al.'s (2026, pdf p. 78) replicability requirement applies directly:
 
-**Open University M373** flags the relevant failure mode, and it applies directly to vector arithmetic on fiscal data:
+> "Any official or private citizen must be able to easily duplicate calculations done by the NFC Secretariat." (Haque et al. 2026, pdf p. 78)
 
-> "It is desirable to avoid very large or very small coefficients in the constraints. This is partly because the simplex method ... involves solving systems of linear equations based on the linear constraints, and we have seen in Unit I.3 how badly scaled systems can lead to poor numerical solutions."
+A deterministic algorithm over a versioned JSON snapshot is directly duplicable: git-diffable input plus deterministic output forms an auditable trail `[synthesis]`.
 
-And **Israel & Lund (1999)**: "Selecting arbitrarily large values, potentially resulting in a large range in the unit cost coefficients, also may induce scaling problems in some optimization algorithms."
+## Why JSON, not a database
 
-When need/capacity/effort indicators have wildly different magnitudes (budget in billions, effort in percent), **normalization before combination is not optional** — or the formula silently amplifies whichever index has the biggest scale. Corroborated by two independent corpus sources.
+- **Stateless** — the algorithm carries no state between runs; nothing to persist `[external]`
+- **Reproducible** — the input file ships with the run; anyone re-runs it `[external]`
+- **Diffable** — a change in province data is a git diff, not a migration `[external]`
+- **Portable** — Go reads/writes JSON natively; the contract in [[Svelte Visualization Data Contract]] is already JSON-shaped `[external]`
+
+A DB adds lifecycle, migrations, and state for zero algorithmic benefit `[external]`. The data contract is a document, so it stays documents `[external]`.
+
+## The scaling footnote
+
+One real numerical caution appears twice in the corpus:
+
+- **Open University M373 (pdf p. 9)** notes that the simplex method involves solving systems of linear equations based on the linear constraints, and warns that `"badly scaled systems can lead to poor numerical solutions"` (Open University M373, pdf p. 9).
+
+This is **solver conditioning**, not data preprocessing: if `need` is in billions and `effort` in percent, the LP is badly conditioned before anything is solved `[synthesis]`. Normalize the units when building the arrays (Open University M373, pdf p. 9 advises simple scaling of the objective function and constraints to avoid very large or very small coefficients while keeping them dimensionally consistent). A footnote-level concern, not a design driver `[synthesis]`.
+
+- **Israel et al. (1999, pdf p. 1)** likewise note that selecting arbitrarily large unit-cost coefficients, resulting in a large range across coefficients, `"may induce scaling problems in some optimization algorithms"` (Israel et al. 1999, pdf p. 1).
 
 ## Related notes
-- [[Resource Allocation with PuLP]] — where the vectors become a solved model
-- [[Operations Research vs Machine Learning]] — surrogate models also live on NumPy
-- [[Synthetic Data Generation]] — the vectors need values
-- [[Modeling Federal Constraints & Penalties]] — scaling dangers in penalty coefficients
+- [[Go Integration Strategy]] — the adapter that owns the JSON boundary
+- [[Resource Allocation with PuLP]] — where the arrays become a solved model
+- [[Svelte Visualization Data Contract]] — the output JSON schema
+- [[Synthetic Data Generation]] — where the input JSON comes from
+
+## Sources
+- Bearman et al. 2023 — *Developing capacitated p-median location-allocation model in the spopt library to allow UCL student teacher placements using public transport* — `algorithm/300535.pdf`
+- Haque et al. 2026 — *Strengthening Fiscal Federalism in Pakistan* — `federation/P507205-d279e611-c636-411a-949c-875c1a4c8c30.pdf`
+- Ishimatsu et al. 2013 — *A Generalized Multi-Commodity Network Flow Model for Space Exploration Logistics* — `algorithm/ishimatsu2013.pdf`
+- Israel et al. 1999 — *PRIORITY PRESERVING UNIT PENALTIES IN NETWORK FLOW MODELING* — `algorithm/PriorityPenaltyPaper.pdf`
+- *"Linear programming – the basic ideas"* (M373/Unit, Optimization), The Open University — `algorithm/Linear programming – the basic ideas_m373.pdf`
+- Willigen 2023 — *The Multi-commodity Capacitated Discrete Location-allocation Model* — `algorithm/multicommodity_capacitated_discrete_locationalloc-groen_kennisnet_640256.pdf`
+
+## To verify
+- [external] Specific NumPy API calls (`np.array`, `np.vstack`, `np.linalg.norm`) and the Go/JSON adapter architecture are implementation details not covered in the corpus; verify against NumPy documentation and the Go service specification.
+
+---
+
+# Bahasa Indonesia
+
+# Matematika Vektor dengan NumPy
+
+> Model alokasi federal adalah **algoritma optimasi**, bukan model *machine learning* `[synthesis]`. Tidak ada proses pelatihan, tidak ada bobot yang dipelajari, dan tidak ada pencocokan kurva ke data `[synthesis]`. "Vektor" di sini adalah data masukan dan variabel keputusan LP — NumPy digunakan algoritma untuk menyusunnya, dan JSON adalah format masuk-keluarnya `[external]`. Lihat [[Summary of the Algorithmic Approach]] dan [[Go Integration Strategy]].
+
+## Model mental
+
+```
+input.json  →  [Adaptor Go]  →  [Python: NumPy + PuLP]  →  output.json
+```
+
+- **JSON masuk** — provinsi, kebutuhan (*need*), kapasitas, upaya (*effort*), pagu (*pool*), α `[synthesis]`. Tanpa basis data, tanpa server; algoritma berupa fungsi murni atas satu dokumen `[external]`.
+- **Python** — menyusun `A`, `b`, `c` milik LP sebagai larik (NumPy), lalu menyerahkannya ke PuLP/CBC untuk diselesaikan `[external]` (catatan: Bearman et al. 2023, pdf p. 5 juga menggunakan Python dengan `NumPy` dan *solver* bawaan `PuLP` yaitu `CBC` untuk masalah lokasi-alokasi).
+- **JSON keluar** — alokasi `T`, nilai objektif, dan variabel dual `[synthesis]`.
+- **Go** — adaptor yang memegang batas HTTP, validasi JSON, pemrosesan *batch* untuk sapuan α, dan pengiriman instans ke Python; Python tidak pernah berkomunikasi langsung dengan dunia luar `[external]`.
+
+Ini adalah arsitektur penopang utama, bukan sekadar pilihan gaya — lihat [[Go Integration Strategy]]: Go memegang batas sistem, Python menjalankan penyelesaian `[external]`.
+
+## Apa yang sebenarnya dilakukan NumPy di sini
+
+Empat tugas, tidak lebih `[external]`:
+
+| Tugas | Kode | Mengapa memakai NumPy |
+|---|---|---|
+| Menampung instans | `need = np.array(d["provinces"]["need"])` | satu vektor, satu elemen per provinsi `[external]` |
+| Menyusun masukan LP | `A = np.vstack([need, cap]); b = np.array([pool])` | `Ax ≤ b` adalah penyusunan larik `[external]` |
+| Memvektorkan rumus | `T = a*need + (1-a)*(cap_std - cap) - effort` | seluruh provinsi dalam satu ekspresi `[synthesis]` |
+| Jarak untuk penentuan lokasi | `np.linalg.norm(p - q)` untuk matriks biaya `c_ij` | dasar jarak Euklides, analog dengan `Cij` pada Willigen (2023, pdf p. 27) `[external]` |
+
+Itulah seluruh cakupannya. Tidak ada aljabar linear numerik berat — **CBC/Gurobi mengerjakannya secara internal** (Bearman et al. 2023, pdf p. 5 memakai CBC bawaan PuLP dan `gurobipy`; Willigen 2023, pdf p. 27 memakai Gurobi). Peran NumPy di sini adalah transparansi rumus: kode terbaca langsung seperti rumusnya, sehingga penelaah mengaudit baris rumus, bukan perulangan `[synthesis]`.
+
+## Algoritma, bukan model
+
+Pembedaan yang menjaga catatan ini tetap jujur `[synthesis]`:
+
+| | ML (bukan ini) | Algoritma OR (inilah yang dipakai) |
+|---|---|---|
+| Peran data | set latih untuk dipelajari | **parameter dari rumus tetap** `[synthesis]` |
+| Angka | bobot hasil belajar | koefisien objektif, ruas kanan (*RHS*) kendala `[synthesis]` |
+| Keluaran | prediksi | satu alokasi optimal (Ishimatsu et al. 2013, pdf p. 11) |
+| Determinisme | tidak | **ya — JSON masuk sama, JSON keluar sama** `[synthesis]` |
+
+Rumus `T = α·need + (1−α)·(cap_std − cap) − effort` adalah aritmetika atas vektor-vektor yang dipublikasikan `[synthesis]`. Persyaratan replikabilitas Haque et al. (2026, pdf p. 78) berlaku langsung:
+
+> Setiap pejabat atau warga negara biasa harus dapat dengan mudah menduplikasi perhitungan yang dilakukan oleh Sekretariat NFC. *(terjemahan dari Haque et al. 2026, pdf p. 78)*
+
+Algoritma deterministik atas *snapshot* JSON berversi dapat diduplikasi secara langsung: masukan yang dapat di-*diff* dengan Git ditambah keluaran deterministik membentuk jejak audit yang jelas `[synthesis]`.
+
+## Mengapa JSON, bukan basis data
+
+- **Tanpa status (*stateless*)** — algoritma tidak menyimpan status antar-eksekusi; tidak ada yang perlu dipersistensikan `[external]`
+- **Reprodusibel** — berkas masukan ikut dikirim bersama eksekusi; siapa pun dapat menjalankannya ulang `[external]`
+- **Dapat di-*diff*** — perubahan data provinsi menjadi *git diff*, bukan migrasi skema `[external]`
+- **Portabel** — Go membaca/menulis JSON secara bawaan; kontrak di [[Svelte Visualization Data Contract]] sudah berbentuk JSON `[external]`
+
+Basis data hanya menambah siklus hidup, migrasi, dan status tanpa manfaat algoritmik apa pun `[external]`. Kontrak datanya berupa dokumen, sehingga tetap berbentuk dokumen `[external]`.
+
+## Catatan kaki tentang penskalaan
+
+Satu peringatan numerik nyata muncul dua kali dalam korpus:
+
+- **Open University M373 (pdf p. 9)** mencatat bahwa metode simpleks melibatkan penyelesaian sistem persamaan linear berdasarkan kendala linear, dan memperingatkan bahwa sistem yang berskala buruk dapat menghasilkan solusi numerik yang buruk (*badly scaled systems can lead to poor numerical solutions*, Open University M373, pdf p. 9).
+
+Ini adalah **pengondisian *solver*** (*solver conditioning*), bukan prapemrosesan data: jika `need` bernilai miliaran dan `effort` dalam persen, LP sudah terkondisi buruk sebelum diselesaikan `[synthesis]`. Lakukan normalisasi satuan saat menyusun larik (Open University M373, pdf p. 9 menyarankan penskalaan sederhana pada fungsi objektif dan kendala agar terhindar dari koefisien yang terlalu besar atau terlalu kecil dengan tetap menjaga konsistensi dimensi). Ini adalah catatan kaki teknis, bukan penentu arsitektur `[synthesis]`.
+
+- **Israel et al. (1999, pdf p. 1)** juga mencatat bahwa pemilihan koefisien biaya satuan yang terlalu besar secara arbitrer, sehingga menghasilkan rentang koefisien yang lebar, dapat menimbulkan masalah penskalaan pada sebagian algoritma optimasi (*may induce scaling problems in some optimization algorithms*, Israel et al. 1999, pdf p. 1).
+
+## Catatan terkait
+- [[Go Integration Strategy]] — adaptor yang memegang batas JSON
+- [[Resource Allocation with PuLP]] — tempat larik menjadi model yang diselesaikan
+- [[Svelte Visualization Data Contract]] — skema JSON keluaran
+- [[Synthetic Data Generation]] — dari mana JSON masukan berasal

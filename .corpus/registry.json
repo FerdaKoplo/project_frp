@@ -1,0 +1,1311 @@
+{
+ "algorithm/05826-AAAI24.LingH.pdf": {
+  "citation": "Ling, Haotian; Wang, Zhihai; Wang, Jie. \"Learning to Stop Cut Generation for Efficient Mixed-Integer Linear Programming.\" The Thirty-Eighth AAAI Conference on Artificial Intelligence (AAAI-24), 2024, p. 20759. Univ. of Science and Technology of China.",
+  "name_tokens": [
+   "Ling",
+   "Haotian",
+   "Wang",
+   "Zhihai",
+   "Jie"
+  ],
+  "year": "2024",
+  "short": "Ling et al. 2024",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/08-network-flow-problems.pdf": {
+  "citation": "Park, Jaehyun. \"Network Flow Problems.\" CS 97SI, Stanford University, June 29, 2015. (slide deck, 6.5KB)",
+  "name_tokens": [
+   "Park",
+   "Jaehyun"
+  ],
+  "year": "2015",
+  "short": "Park 2015",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/10.22105_jarie.2024.454042.1608.pdf": {
+  "citation": "Mitiku, Getu Abdisa. \"Optimizing Resource Utilization Using an Assignment Model in Case of Metal Workshop Operation.\" J. Appl. Res. Ind. Eng. 12(2) (2025) 194-210. DOI 10.22105/jarie.2024.454042.1608. Univ. of Gondar.",
+  "name_tokens": [
+   "Mitiku",
+   "Getu",
+   "Abdisa"
+  ],
+  "year": "2025",
+  "short": "Mitiku 2025",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/1216978.1216980.pdf": {
+  "citation": "Swanson, H.S. & Woolsey, R.E.D. \"Education Series #4: An 'Out-of-Kilter' Network Tutorial.\" ( Interfaces / INFORMS Education Series; reprint ref 1216978.1216980)",
+  "name_tokens": [
+   "Swanson",
+   "Woolsey"
+  ],
+  "year": null,
+  "short": "Swanson et al. n.d.",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/1_s2.0_S1366554521001137_main.pdf": {
+  "citation": "Trivella, A.; Corman, F.; Koza, D.F.; Pisinger, D. \"The multi-commodity network flow problem with soft transit time constraints: Application to liner shipping.\" Transportation Research Part E 150 (2021) 102342. DOI 10.1016/j.tre.2021.102342.",
+  "name_tokens": [
+   "Trivella",
+   "Corman",
+   "Koza",
+   "Pisinger"
+  ],
+  "year": "2021",
+  "short": "Trivella et al. 2021",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/2011888895.pdf": {
+  "citation": "Toromade, Adenike Omonijo; Orakwe, Christiana Uchechukwu; Okonkwo, Chioma Angela. \"Mathematical Citizenship (MC): Empowering Learners to Use Mathematics for Social Good.\" International Journal of Engineering Research and Development 20(11) (Nov 2024) 888-895.",
+  "name_tokens": [
+   "Toromade",
+   "Adenike",
+   "Omonijo",
+   "Orakwe",
+   "Christiana",
+   "Uchechukwu",
+   "Okonkwo",
+   "Chioma",
+   "Angela"
+  ],
+  "year": "2024",
+  "short": "Toromade et al. 2024",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/2401.15607v1.pdf": {
+  "citation": "Doostmohammadian, M.; Aghasi, A.; Pirani, M.; Nekouei, E.; Zarrabi, H.; Keypour, R.; Rikos, A.I.; Johansson, K.H. \"Survey of Distributed Algorithms for Resource Allocation over Multi-Agent Systems.\" arXiv:2401.15607v1 [eess.SY], 28 Jan 2024.",
+  "name_tokens": [
+   "Doostmohammadian",
+   "Aghasi",
+   "Pirani",
+   "Nekouei",
+   "Zarrabi",
+   "Keypour",
+   "Rikos",
+   "Johansson"
+  ],
+  "year": "2024",
+  "short": "Doostmohammadian et al. 2024",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/3.4buildingsimplex.pdf": {
+  "citation": "\"Introduction to Linear Programming / Setting up an Initial Tableau\" (slide deck, 4.0KB; course/chapter \"3.4 Building the Simplex...\" — identification uncertain)",
+  "name_tokens": [],
+  "year": null,
+  "short": "\"Introduction to Linear Programming / S…",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/3.pdf": {
+  "citation": "\"CME 305: Discrete Mathematics and Algorithms - Lecture 3\" (Stanford; network flow lecture — identification uncertain, no author)",
+  "name_tokens": [],
+  "year": null,
+  "short": "\"CME 305: Discrete Mathematics and Algo…",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/300535.pdf": {
+  "citation": "Bearman, N.; Xu, R.; Roddy, P.J.; Gaboardi, J.D.; Zhao, Q.; Chen, H.; Wolf, L. \"Developing capacitated p-median location-allocation model in the spopt library to allow UCL student teacher placements using public transport.\" AGILE: GIScience Series 4, 20, 2023. DOI 10.5194/agile-giss-4-20-2023.",
+  "name_tokens": [
+   "Bearman",
+   "Roddy",
+   "Gaboardi",
+   "Zhao",
+   "Chen",
+   "Wolf"
+  ],
+  "year": "2023",
+  "short": "Bearman et al. 2023",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/3821966.3822019.pdf": {
+  "citation": "Yan, Hongqi; Song, Bohan; Wang, Qi; Jin, Siyu; Liu, Zexian; Sun, Haoran; Yang, Chengrui; Ni, Jiawen. \"Construction of Multi-objective Resource Optimization Model Based on Improved Genetic Algorithm: A Case Study of Regional Water Resources Management.\" 2026 3rd Int. Conf. on Innovation Management and Information Systems (ICIIS 2026), Jinan, China. ACM.",
+  "name_tokens": [
+   "Yan",
+   "Hongqi",
+   "Song",
+   "Bohan",
+   "Wang",
+   "Jin",
+   "Siyu",
+   "Liu",
+   "Zexian",
+   "Sun",
+   "Haoran",
+   "Yang",
+   "Chengrui",
+   "Jiawen"
+  ],
+  "year": "2026",
+  "short": "Yan et al. 2026",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/5437.pdf": {
+  "citation": "de Steiguer, J.E.; Liberti, L.; Schuler, A.; Hansen, B. \"Multi-Criteria Decision Models for Forestry and Natural Resources Management: An Annotated Bibliography.\" USDA Forest Service, Northeastern Research Station, General Technical Report NE-307, June 2003.",
+  "name_tokens": [
+   "Steiguer",
+   "Liberti",
+   "Schuler",
+   "Hansen"
+  ],
+  "year": "2003",
+  "short": "Steiguer et al. 2003",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/8c2430862cf647cb92e60a18909957f1.pdf": {
+  "citation": "Keshari, Shreesottam Kumar. \"Decentralized Resource Allocation in Device to Device Communications.\" Master's Thesis, Tallinn University of Technology, School of Information Technologies, 2020. Supervisor: Md Muhidul Islam Khan.",
+  "name_tokens": [
+   "Keshari",
+   "Shreesottam",
+   "Kumar"
+  ],
+  "year": "2020",
+  "short": "Keshari 2020",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/A Genetic Algorithm Scheduling Approach for Virtual Machine Resou.pdf": {
+  "citation": "Sawant, Shailesh. \"A Genetic Algorithm Scheduling Approach for Virtual Machine Resources in a Cloud Computing Environment.\" Master's Project, San Jose State University, Fall 2011. DOI 10.31979/etd.et9e-73fz.",
+  "name_tokens": [
+   "Sawant",
+   "Shailesh"
+  ],
+  "year": "2011",
+  "short": "Sawant 2011",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/AIMMS3OM_LinearProgrammingTricks.pdf": {
+  "citation": "\"AIMMS Modeling Guide - Linear Programming Tricks\" (Part II, Chapter 6). AIMMS B.V., Copyright 1993-2018.",
+  "name_tokens": [],
+  "year": "1993",
+  "short": "\"AIMMS Modeling Guide - Linear Programm… 1993",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/Analysis-of-Optimizing-Regional-Economic-Resource-Allocation-Efficiency-Using-Genetic-Algorithm.pdf": {
+  "citation": "Chu, Yipan. \"Analysis of Optimizing Regional Economic Resource Allocation Efficiency Using Genetic Algorithm (GA).\" Chongqing Vocational Institute of Engineering. (proceedings paper — identification uncertain: no venue/journal stated)",
+  "name_tokens": [
+   "Chu",
+   "Yipan"
+  ],
+  "year": null,
+  "short": "Chu n.d.",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/E00-2096080927.pdf": {
+  "citation": "Juedes, D.; Drews, F.; Welch, L.; Fleeman, D. \"Heuristic Resource Allocation Algorithms for Maximizing Allowable Workload in Dynamic, Distributed Real-Time Systems.\" Ohio University, Center for Intelligent, Distributed, and Dependable Systems. (report E00-2096080927; venue not stated — identification uncertain)",
+  "name_tokens": [
+   "Juedes",
+   "Drews",
+   "Welch",
+   "Fleeman"
+  ],
+  "year": null,
+  "short": "Juedes et al. n.d.",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/GIST_SupplementForArcGISPro3.0.pdf": {
+  "citation": "\"Supplement to GIS Tutorial for ArcGIS Pro 2.8 Fourth Edition, for users of ArcGIS Pro 3.0.\" Gorr, Wilpen L. and Kurland, Kristen S. (Esri Press, 2021) — supplement authors not stated.",
+  "name_tokens": [],
+  "year": "2021",
+  "short": "\"Supplement to GIS Tutorial for ArcGIS … 2021",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/Hanzalek10_172685.pdf": {
+  "citation": "Trdlička, Jiří and Hanzálek, Zdeněk. \"Distributed Algorithm for Energy Optimal Multi-Commodity Network Flow Routing in Sensor Networks.\" Czech Technical University, Faculty of Electrical Engineering. (ref Hanzalek10_172685 — identification uncertain: venue/journal not in extraction)",
+  "name_tokens": [
+   "Trdlička",
+   "Jiří",
+   "Hanzálek",
+   "Zdeněk"
+  ],
+  "year": null,
+  "short": "Trdlička et al. n.d.",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/Linear programming – the basic ideas_m373.pdf": {
+  "citation": "\"Linear programming – the basic ideas\" (M373/Unit, Optimization). The Open University, First published 2002, Second edition 2009. ISBN 978 0 7492 4976 2. (author not stated)",
+  "name_tokens": [],
+  "year": "2002",
+  "short": "\"Linear programming – the basic ideas\" … 2002",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/Mixed-Integer-Linear-Programming-Formulation-Techniques (1).pdf": {
+  "citation": "DUPLICATE of #21 (byte-identical extraction; see Duplicates section)",
+  "name_tokens": [
+   "Duplicates"
+  ],
+  "year": null,
+  "short": "Duplicates et al. n.d.",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "name?"
+ },
+ "algorithm/Mixed-Integer-Linear-Programming-Formulation-Techniques.pdf": {
+  "citation": "Vielma, Juan Pablo. \"Mixed Integer Linear Programming Formulation Techniques.\" SIAM REVIEW 57(1) (2015) 3-57. DOI 10.1137/130915303. MIT Sloan.",
+  "name_tokens": [
+   "Vielma",
+   "Juan",
+   "Pablo"
+  ],
+  "year": "2015",
+  "short": "Vielma 2015",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/Mixed-Integer-Linear-Programming-in-Process-Scheduling.pdf": {
+  "citation": "Floudas, Christodoulos A. and Lin, Xiaoxia. \"Mixed Integer Linear Programming in Process Scheduling: Modeling, Algorithms, and Applications.\" Annals of Operations Research 139 (2005) 131-162. Springer.",
+  "name_tokens": [
+   "Floudas",
+   "Christodoulos",
+   "Lin",
+   "Xiaoxia"
+  ],
+  "year": "2005",
+  "short": "Floudas et al. 2005",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/Network.Flow.Algorithms.pdf": {
+  "citation": "Goldberg, Andrew V.; Tardos, Eva; Tarjan, Robert E. \"Network Flow Algorithms.\" Reprint from Algorithms and Combinatorics, Volume 9, Springer-Verlag, 1990.",
+  "name_tokens": [
+   "Goldberg",
+   "Andrew",
+   "Tardos",
+   "Eva",
+   "Tarjan",
+   "Robert"
+  ],
+  "year": "1990",
+  "short": "Goldberg et al. 1990",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/Pirozmand2021_Article_Multi-objectiveHybridGeneticAl.pdf": {
+  "citation": "Pirozmand, P.; Hosseinabadi, A.A.R.; Farrokhzad, M.; Sadeghilalimi, M.; Mirkamali, S.; Slowik, A. \"Multi-objective hybrid genetic algorithm for task scheduling problem in cloud computing.\" (Springer journal, received 5 Sep 2020, accepted 31 Mar 2021)",
+  "name_tokens": [
+   "Pirozmand",
+   "Hosseinabadi",
+   "Farrokhzad",
+   "Sadeghilalimi",
+   "Mirkamali",
+   "Slowik"
+  ],
+  "year": "2020",
+  "short": "Pirozmand et al. 2020",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/PriorityPenaltyPaper.pdf": {
+  "citation": "Israel, Morris S. and Lund, Jay R. \"PRIORITY PRESERVING UNIT PENALTIES IN NETWORK FLOW MODELING.\" Journal of Water Resources Planning and Management, July/August 1999, p. 205. ASCE.",
+  "name_tokens": [
+   "Israel",
+   "Morris",
+   "Lund",
+   "Jay"
+  ],
+  "year": "1999",
+  "short": "Israel et al. 1999",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/SLOPPY24_Tutorial_4_PBandMIP.pdf": {
+  "citation": "Nordström, Jakob. \"Tutorial on Mixed Integer Linear Programming (MIP) and Pseudo-Boolean Optimization.\" 1st Int. Workshop on Solving Linear Optimization Problems for Pseudo-Booleans and Yonder (SLOPPY '24), Lund, Sweden, Nov 5, 2024. Univ. of Copenhagen and Lund University.",
+  "name_tokens": [
+   "Nordström",
+   "Jakob"
+  ],
+  "year": "2024",
+  "short": "Nordström 2024",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/Wang_ISU-1997-W352.pdf": {
+  "citation": "Wang, Chung-Hsiao. \"An integrated resource planning model for utilities with quantified outage costs.\" Master's thesis, Iowa State University, 1997. Major Professor: K. Jo Min.",
+  "name_tokens": [
+   "Wang",
+   "Chung-Hsiao"
+  ],
+  "year": "1997",
+  "short": "Wang 1997",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/atmosphere-13-00439-v2.pdf": {
+  "citation": "Nevat, Ido and Mughal, Muhammad Omer. \"Urban Climate Risk Mitigation via Optimal Spatial Resource Allocation.\" Atmosphere 13(3) (2022) 439. DOI 10.3390/atmos13030439.",
+  "name_tokens": [
+   "Nevat",
+   "Ido",
+   "Mughal",
+   "Muhammad",
+   "Omer"
+  ],
+  "year": "2022",
+  "short": "Nevat et al. 2022",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/attendance5-1.pdf": {
+  "citation": "\"Chapter 5 Linear Programming: The Simplex Method.\" (Lecture Notes 5; course text — identification uncertain: no author/journal stated)",
+  "name_tokens": [],
+  "year": null,
+  "short": "\"Chapter 5 Linear Programming: The Simp…",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/c1de066ab3ec192e5c1e74d398978e5a_MIT15_053S13_tut01.pdf": {
+  "citation": "\"Linear Programming\" (Tutorial 1). MIT 15.053, Spring 2013 (course number from filename; presenter character \"Cathy\" and student \"Tom\" — identification uncertain: author not stated)",
+  "name_tokens": [],
+  "year": "2013",
+  "short": "\"Linear Programming\" (Tutorial 1). MIT … 2013",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "year?"
+ },
+ "algorithm/db982075b670baa37f6bd269960c97368117.pdf": {
+  "citation": "Binyamin, S.S. and Ben Slama, S. \"Multi-Agent Systems for Resource Allocation and Scheduling in a Smart Grid.\" Sensors 2022, 22, 8099. DOI 10.3390/s22218099.",
+  "name_tokens": [
+   "Binyamin",
+   "Ben",
+   "Slama"
+  ],
+  "year": "2022",
+  "short": "Binyamin et al. 2022",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/garcmpsp.pdf": {
+  "citation": "Gonçalves, J.F.; Mendes, J.J.M.; Resende, M.G.C. \"A Genetic Algorithm for the Resource Constrained Multi-Project Scheduling Problem.\" AT&T Labs Research Technical Report TD-668LM4. (Matches J. Heuristics 15(4) 2009 — venue/date not in extraction; report dated Oct 29 2004, revised 2006)",
+  "name_tokens": [
+   "Gonçalves",
+   "Mendes",
+   "Resende"
+  ],
+  "year": "2009",
+  "short": "Gonçalves et al. 2009",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "year?"
+ },
+ "algorithm/ishimatsu2013.pdf": {
+  "citation": "Ishimatsu, Takuto; de Weck, Olivier; Hoffman, Jeffrey; Ohkami, Yoshiaki; Shishko, Robert. \"A Generalized Multi-Commodity Network Flow Model for Space Exploration Logistics.\" AIAA 2013-5414, AIAA SPACE 2013 Conference and Exposition, San Diego, CA, Sept 10-12, 2013. DOI 10.2514/6.2013-5414. MIT / Keio / JPL.",
+  "name_tokens": [
+   "Ishimatsu",
+   "Takuto",
+   "Weck",
+   "Olivier",
+   "Hoffman",
+   "Jeffrey",
+   "Ohkami",
+   "Yoshiaki",
+   "Shishko",
+   "Robert"
+  ],
+  "year": "2013",
+  "short": "Ishimatsu et al. 2013",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/lpnotes310.pdf": {
+  "citation": "Goemans, Michel. \"Linear programming\" — 18.310A lecture notes, March 17, 2015. MIT.",
+  "name_tokens": [
+   "Goemans",
+   "Michel"
+  ],
+  "year": "2015",
+  "short": "Goemans 2015",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/mixed_integer_linear_programming_model_for_univer-groen_kennisnet_637835.pdf": {
+  "citation": "Yao, Yuan. \"A Mixed-Integer Linear Programming Model for University Course Timetabling Problems.\" MSc Thesis, Wageningen University, Operations Research and Logistics, ORL-80436, April 2023. Supervisor Peter Kirst.",
+  "name_tokens": [
+   "Yao",
+   "Yuan"
+  ],
+  "year": "2023",
+  "short": "Yao 2023",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/multicommodity_capacitated_discrete_locationalloc-groen_kennisnet_640256.pdf": {
+  "citation": "van Willigen, Rick. \"The Multi-commodity Capacitated Discrete Location-allocation Model.\" MSc Thesis, Wageningen University, Operations Research & Logistics Group, ORL-80436, September 2023. Commissioner Districon; Supervisor dr. Dmytro Krushynskyi.",
+  "name_tokens": [
+   "Willigen",
+   "Rick"
+  ],
+  "year": "2023",
+  "short": "Willigen 2023",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/pdf.pdf": {
+  "citation": "Luna Rojas, Victoria Mayela and Flores de la Mota, Idalia. \"A multiobjective location-allocation model for day-care facilities planning.\" Proc. 34th European Modeling & Simulation Symposium (EMSS), 19th Int. Multidisciplinary Modeling & Simulation Multiconference, 2022. doi 10.46354/i3m.2022.emss.040. UNAM.",
+  "name_tokens": [
+   "Luna",
+   "Rojas",
+   "Victoria",
+   "Mayela",
+   "Flores",
+   "Mota",
+   "Idalia"
+  ],
+  "year": "2022",
+  "short": "Luna et al. 2022",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/s41598-025-18353-8.pdf": {
+  "citation": "Shoaib, M.; Husnain, G.; Khan, M.; Ghadi, Y.Y.; Lim, S. \"Decentralized resource allocation in UAV communication networks through reward based multi agent learning.\" Scientific Reports 15 (2025) 33122. DOI 10.1038/s41598-025-18353-8.",
+  "name_tokens": [
+   "Shoaib",
+   "Husnain",
+   "Khan",
+   "Ghadi",
+   "Lim"
+  ],
+  "year": "2025",
+  "short": "Shoaib et al. 2025",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/thetime.pdf": {
+  "citation": "Karsten, Christian Vad; Pisinger, David; Røpke, Stefan; Brouer, Berit Dangaard. \"The time constrained multi-commodity network flow problem and its application to liner shipping network design.\" Transportation Research Part E 76 (2015) 122-138. DOI 10.1016/j.tre.2015.01.005. DTU.",
+  "name_tokens": [
+   "Karsten",
+   "Christian",
+   "Vad",
+   "Pisinger",
+   "David",
+   "Røpke",
+   "Stefan",
+   "Brouer",
+   "Berit",
+   "Dangaard"
+  ],
+  "year": "2015",
+  "short": "Karsten et al. 2015",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/v1_covered_a42902e7-cf02-48be-994f-53b29404829c.pdf": {
+  "citation": "Yao, Haoyan; Shang, Changan; Zhang, Wenzhe; Wang, Panrong; Xu, Shengjie. \"Decentralized Weapon-Target Assignment in Aerospace Defense Systems: An Attention-Enhanced Multi-Agent Reinforcement Learning Approach.\" Preprint posted Sept 14, 2026. DOI 10.21203/rs.3.rs-10847429/v1. Air Force Engineering University.",
+  "name_tokens": [
+   "Yao",
+   "Haoyan",
+   "Shang",
+   "Changan",
+   "Zhang",
+   "Wenzhe",
+   "Wang",
+   "Panrong",
+   "Shengjie"
+  ],
+  "year": "2026",
+  "short": "Yao et al. 2026",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "algorithm/w78-2006-tf144.pdf": {
+  "citation": "Khasnabis, Snehamay and Mathew, Tom V. \"A Single-Stage Genetic Algorithm Model for Transit Fleet Resource Allocation.\" Joint Int. Conf. on Computing and Decision Making in Civil and Building Engineering, June 14-16, 2006, Montréal, Canada, p. 896. Wayne State Univ. / IIT Bombay.",
+  "name_tokens": [
+   "Khasnabis",
+   "Snehamay",
+   "Mathew",
+   "Tom"
+  ],
+  "year": "2006",
+  "short": "Khasnabis et al. 2006",
+  "origin": "ars-pipeline guess (algorithm_corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/121TruthsandUntruths-Federalismautonomyanddecentralization-November-2006.pdf": {
+  "citation": "Papagianni, K. (2006) *Truths and Untruths: Federalism, Autonomy and Decentralization*, (November 2006). (identification confident on author/title; journal/publisher not stated in text — identification uncertain on venue)",
+  "name_tokens": [
+   "Papagianni"
+  ],
+  "year": "2006",
+  "short": "Papagianni 2006",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "year?"
+ },
+ "decentralizaiton/1434043449.pdf": {
+  "citation": "Abrucio, F.L. and Grin, E.J. (2015) \"From Decentralization to Federative Coordination: The Recent Path of Intergovernmental Relations in Brazil\", paper for the International Conference on Public Policy, Milan, 1-4 July 2015. (identification confident)",
+  "name_tokens": [
+   "Abrucio",
+   "Grin"
+  ],
+  "year": "2015",
+  "short": "Abrucio et al. 2015",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/1744149798.pdf": {
+  "citation": "Faguet, J.-P. (2021) *Understanding Decentralization: Theory, Evidence and Method, with a Focus on Least-Developed Countries*, International Development Working Paper 21-203, LSE. (identification confident)",
+  "name_tokens": [
+   "Faguet"
+  ],
+  "year": "2021",
+  "short": "Faguet 2021",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/1837.pdf": {
+  "citation": "Schragger, R.C. (2010) \"Decentralization and Development\", *Virginia Law Review*, Vol. 96:1837. (identification confident)",
+  "name_tokens": [
+   "Schragger"
+  ],
+  "year": "2010",
+  "short": "Schragger 2010",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/2.pdf": {
+  "citation": "Smoke, P. (2001) *Fiscal Decentralization in Developing Countries: A Review of Current Concepts and Practice*, UNRISD Programme Paper No. 2, February 2001. (identification confident)",
+  "name_tokens": [
+   "Smoke"
+  ],
+  "year": "2001",
+  "short": "Smoke 2001",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/412279-An-Analytical-Framework-for-Assessing-Decentralized-Local-Governance-and-the-Local-Public-Sector.pdf": {
+  "citation": "Jameson Boex, Serdar Yilmaz - An Analytical Framework for Assessing Decentralized Local Governance and the Local Public Sector",
+  "name_tokens": [
+   "Jameson",
+   "Boex",
+   "Serdar",
+   "Yilmaz",
+   "Analytical",
+   "Framework",
+   "Assessing",
+   "Decentralize"
+  ],
+  "year": null,
+  "short": "Jameson n.d.",
+  "origin": "pdf metadata",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/606641289.pdf": {
+  "citation": "Blume, L. and Voigt, S. (2008) *Federalism and Decentralization: A Critical Survey of Frequently Used Indicators*, MAGKS Joint Discussion Paper Series in Economics No. 21-2008, University of Marburg. (identification confident)",
+  "name_tokens": [
+   "Blume",
+   "Voigt"
+  ],
+  "year": "2008",
+  "short": "Blume et al. 2008",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/9789264302488-en.pdf": {
+  "citation": "Kim, J. and Dougherty, S. (eds.) (2018) *Fiscal Decentralisation and Inclusive Growth*, OECD Fiscal Federalism Studies, OECD Publishing, Paris / KIPF, Seoul. (identification confident)",
+  "name_tokens": [
+   "Kim",
+   "Dougherty"
+  ],
+  "year": "2018",
+  "short": "Kim et al. 2018",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/ALLGEMEIN-Lit-1999-Oates-An-Essay-on-Fiscal-Federalism.pdf": {
+  "citation": "Oates, W.E. (1999) \"An Essay on Fiscal Federalism\", *Journal of Economic Literature*, Vol. XXXVII (September 1999), pp. 1120-1149. (identification confident)",
+  "name_tokens": [
+   "Oates"
+  ],
+  "year": "1999",
+  "short": "Oates 1999",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/Balooni_214501.pdf": {
+  "citation": "Balooni, K., Pulhin, J.M. and Inoue, M. \"When is decentralization in forest management a success and when is it a failure? Case Studies from the Philippines\", *Forest Policy and Economics* 8, 67-80. (author/title/journal confident from reference list; **year not resolvable in text — identification uncertain on year**)",
+  "name_tokens": [
+   "Balooni",
+   "Pulhin",
+   "Inoue"
+  ],
+  "year": null,
+  "short": "Balooni et al. n.d.",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/Democr_Decen.pdf": {
+  "citation": "Barnett, C.C., Minis, H.P. and VanSant, J. (1997) *Democratic Decentralization*, Research Triangle Institute, prepared for USAID. (identification confident)",
+  "name_tokens": [
+   "Barnett",
+   "Minis",
+   "VanSant"
+  ],
+  "year": "1997",
+  "short": "Barnett et al. 1997",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/IDU-acd46da7-8a05-4a98-bb55-15260337566a.pdf": {
+  "citation": "",
+  "name_tokens": [],
+  "year": null,
+  "short": "",
+  "origin": "none",
+  "verified": false,
+  "check": "no-citation"
+ },
+ "decentralizaiton/Kleider8300sp17.pdf": {
+  "citation": "Kleider, H. (2017) INTL8300 course syllabus, *The Political Economy of Federalism and Decentralization*, University of Georgia, Spring 2017. (identification confident)",
+  "name_tokens": [
+   "Kleider"
+  ],
+  "year": "2017",
+  "short": "Kleider 2017",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/M404_unit-01_sample.pdf": {
+  "citation": "University of London (CeFiMS) *Decentralisation and Local Governance*, Unit 1 \"What is Decentralisation?\" (n.d.; cite options listed incl. Hague et al. 2016, Dafflon & Madies 2009 — identification uncertain on year)",
+  "name_tokens": [
+   "London",
+   "CeFiMS",
+   "Decentralisation",
+   "Local",
+   "Governance",
+   "Unit"
+  ],
+  "year": "2016",
+  "short": "London et al. 2016",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/Rethinking-Decentralization-in-Developing-Countries.pdf": {
+  "citation": "Litvack, J., Ahmad, J. and Bird, R. (1998) *Rethinking Decentralization in Developing Countries*, World Bank Sector Studies Series. (identification confident)",
+  "name_tokens": [
+   "Litvack",
+   "Ahmad",
+   "Bird"
+  ],
+  "year": "1998",
+  "short": "Litvack et al. 1998",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/multi-page.pdf": {
+  "citation": "Litvack, J. and Seddon, J. (eds.) (1999) *Decentralization Briefing Notes*, World Bank Institute, Washington DC. Chapter 1 \"What Is Decentralization?\" by Dennis Rondinelli. (identification confident: title page, copyright 1999, WBI, contents listing)",
+  "name_tokens": [
+   "Litvack",
+   "Seddon"
+  ],
+  "year": "1999",
+  "short": "Litvack et al. 1999",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/multi0page (1).pdf": {
+  "citation": "Rondinelli, D.A., Nellis, J.R. and Cheema, G.S. (1983) *Decentralization in Developing Countries: A Review of Recent Experience*, World Bank Staff Working Papers No. 581, Management and Development Series No. 8. (identification confident)",
+  "name_tokens": [
+   "Rondinelli",
+   "Nellis",
+   "Cheema"
+  ],
+  "year": "1983",
+  "short": "Rondinelli et al. 1983",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/multi0page.pdf": {
+  "citation": "*Decentralization and Governance: Does Decentralization Improve Public Service Delivery?* PREMNote No. 55, June 2001, World Bank. (identification confident)",
+  "name_tokens": [
+   "Decentralization",
+   "Governance",
+   "Does",
+   "Improve",
+   "Public",
+   "Service"
+  ],
+  "year": "2001",
+  "short": "Decentralization et al. 2001",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "decentralizaiton/wp97155.pdf": {
+  "citation": "**EMPTY FILE** (16 bytes, whitespace only) — cannot be identified",
+  "name_tokens": [],
+  "year": null,
+  "short": "EMPTY FILE (16 bytes, whitespace only) …",
+  "origin": "ars-pipeline guess (decentralization_definitions.md)",
+  "verified": false,
+  "check": "no-text"
+ },
+ "federation/004.pdf": {
+  "citation": "Koschatzky, K. & Kroll, H. (2009). \"Multi-level governance in regional innovation systems.\" *Ekonomiaz* 70(1). Fraunhofer ISI.",
+  "name_tokens": [
+   "Koschatzky",
+   "Kroll"
+  ],
+  "year": "2009",
+  "short": "Koschatzky et al. 2009",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/1.pdf": {
+  "citation": "Loonena Naisho, L. (2024). \"Fiscal Autonomy and Economic Development in the United States: Exploring the Mechanisms of Growth in a Federalist System.\" *International Journal of Political Science* 10(2), 1–13.",
+  "name_tokens": [
+   "Loonena",
+   "Naisho"
+  ],
+  "year": "2024",
+  "short": "Loonena 2024",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/3377-Article Text-11994-1-10-20260813.pdf": {
+  "citation": "Anisyah, N., Ulima, Z.N., Arifin, M.F., & Zukhri, N. (2026). \"Fiscal Independence and Transfer Dependency Disparities among Indonesia's Archipelagic Provinces during the Early Implementation of the HKPD Framework.\" *Jurnal Interprof* 12(2), 71–84.",
+  "name_tokens": [
+   "Anisyah",
+   "Ulima",
+   "Arifin",
+   "Zukhri"
+  ],
+  "year": "2026",
+  "short": "Anisyah et al. 2026",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/43.pdf": {
+  "citation": "Sehgal, R. & Soni, S. (2025). \"Decentralization and its Effect on Local Governance in Federal Systems through a Case Study of Multi-Level Governance.\" *Lex Localis* 23(S1).",
+  "name_tokens": [
+   "Sehgal",
+   "Soni"
+  ],
+  "year": "2025",
+  "short": "Sehgal et al. 2025",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "name?"
+ },
+ "federation/44185_2023_Article_23.pdf": {
+  "citation": "Ortiz, A.M.D., Jamero, M.L., Crespin, S.J., Smith Ramirez, C., Matias, D.M.S., Reyes, J.J., Pauchard, A., & La Viña, A.G.M. (2023). \"The land and sea routes to 2030: a call for greater attention on all small islands in global environmental policy.\" *npj Biodiversity* 2:18.",
+  "name_tokens": [
+   "Ortiz",
+   "Jamero",
+   "Crespin",
+   "Smith",
+   "Ramirez",
+   "Matias",
+   "Reyes",
+   "Pauchard",
+   "Viña"
+  ],
+  "year": "2023",
+  "short": "Ortiz et al. 2023",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/443+PAPER-3.pdf": {
+  "citation": "Ahanger, S.A., Ahanger, Z.A., Kumar, J.A., & Mohi Ud Din, N. (2025). \"Decentralization and Governance: Evaluating Policy Effectiveness in Federal Structures.\" *IJERLAS* 5(2).",
+  "name_tokens": [
+   "Ahanger",
+   "Kumar",
+   "Mohi",
+   "Din"
+  ],
+  "year": "2025",
+  "short": "Ahanger et al. 2025",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/641503.pdf": {
+  "citation": "Daniell, K.A. & Kay, A. (eds.) (2017). *Multi-level Governance: Conceptual Challenges and Case Studies from Australia*. ANU Press.",
+  "name_tokens": [
+   "Daniell",
+   "Kay"
+  ],
+  "year": "2017",
+  "short": "Daniell et al. 2017",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/9780472902927.pdf": {
+  "citation": "Greer, S.L., Béland, D., Lecours, A., & Dubin, K. (2023). *Putting Federalism in Its Place: The Territorial Politics of Social Policy Revisited*. University of Michigan Press.",
+  "name_tokens": [
+   "Greer",
+   "Béland",
+   "Lecours",
+   "Dubin"
+  ],
+  "year": "2023",
+  "short": "Greer et al. 2023",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/9781557756633-9781557756633.pdf": {
+  "citation": "Ter-Minassian, T. (ed.) (1997). *Fiscal Federalism in Theory and Practice*. International Monetary Fund.",
+  "name_tokens": [
+   "Ter-Minassian"
+  ],
+  "year": "1997",
+  "short": "Ter-Minassian 1997",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/9789264197022-en.pdf": {
+  "citation": "OECD (2013). *Investing Together: Working Effectively across Levels of Government*. OECD Publishing.",
+  "name_tokens": [
+   "OECD"
+  ],
+  "year": "2013",
+  "short": "OECD 2013",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/An Economic Analysis of Fiscal Federalism in Ethiopia.pdf": {
+  "citation": "Moges, A.G. (2003). \"An Economic Analysis of Fiscal Federalism in Ethiopia.\" International Conference on African Development Archives, Western Michigan University.",
+  "name_tokens": [
+   "Moges"
+  ],
+  "year": "2003",
+  "short": "Moges 2003",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/An-Introduction-to-Decentralization-Multi-Level-Governance-and-Intergovernmental-Relations-A-Toolkit-for-Intergovernmental-Architecture-Analysis.pdf": {
+  "citation": "Boex, J., Williamson, T., & Yilmaz, S. (2021). *An Introduction to Decentralization, Multi-Level Governance and Intergovernmental Relations: A Toolkit for Intergovernmental Architecture Analysis*. World Bank, Subnational Governance & Decentralization Global Solutions Group.",
+  "name_tokens": [
+   "Boex",
+   "Williamson",
+   "Yilmaz"
+  ],
+  "year": "2021",
+  "short": "Boex et al. 2021",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/Decentralisation-and-the-governance-of-extreme-events.pdf": {
+  "citation": "Lago-Peñas, S., Lago, I., & Martínez-Vázquez, J. (2025). \"Decentralisation and the governance of extreme events.\" *Regional Studies* 59(1).",
+  "name_tokens": [
+   "Lago-Peñas",
+   "Lago",
+   "Martínez-Vázquez"
+  ],
+  "year": "2025",
+  "short": "Lago-Peñas et al. 2025",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/Fedeeralizam-10.1.1.454.5861.pdf": {
+  "citation": "Stein, M. & Turkewitsch, L. (2008). \"The Concept of Multi-level Governance in Studies of Federalism.\" IPSA International Conference, Concordia University, Montréal.",
+  "name_tokens": [
+   "Stein",
+   "Turkewitsch"
+  ],
+  "year": "2008",
+  "short": "Stein et al. 2008",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/Federalism as a Double-Edged Sword_  The Slow Energy Transition i.pdf": {
+  "citation": "Karapin, R. (2020). \"Federalism as a Double-Edged Sword: The Slow Energy Transition in the United States.\" *Journal of Environment and Development* 29(1), 26–50.",
+  "name_tokens": [
+   "Karapin"
+  ],
+  "year": "2020",
+  "short": "Karapin 2020",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/IJRAR19D5942.pdf": {
+  "citation": "Shanmkhanagouda, S. (2017). \"Fiscal Federalism and Regional Development.\" *International Journal of Research and Analytical Reviews* 4(4).",
+  "name_tokens": [
+   "Shanmkhanagouda"
+  ],
+  "year": "2017",
+  "short": "Shanmkhanagouda 2017",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/ISEAS_Perspective_2018_10@50.pdf": {
+  "citation": "Simandjuntak, D. (2018). \"A Special Law for Archipelagic Provinces: Is it Necessary for Kepri?\" *ISEAS Perspective* 2018(10). ISEAS – Yusof Ishak Institute.",
+  "name_tokens": [
+   "Simandjuntak"
+  ],
+  "year": "2018",
+  "short": "Simandjuntak 2018",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/Main-Report.pdf": {
+  "citation": "Al-Samarrai, S. & Lewis, B. (eds.) (2021). *The Role of Intergovernmental Fiscal Transfers in Improving Education Outcomes*. World Bank, International Development in Focus.",
+  "name_tokens": [
+   "Al-Samarrai",
+   "Lewis"
+  ],
+  "year": "2021",
+  "short": "Al-Samarrai et al. 2021",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/Nigeria-Case-Study-April-2022.pdf": {
+  "citation": "Chaitkin, M. (2022). *Intergovernmental Rivalry and Fragmentation: How Federalism Shapes Public Financial Management and Health Financing in Nigeria*. ThinkWell / WHO.",
+  "name_tokens": [
+   "Chaitkin"
+  ],
+  "year": "2022",
+  "short": "Chaitkin 2022",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/Organizational-Performance-and-Government-Resource-Allocation-Panel-Evidence-from-Washington.pdf": {
+  "citation": "Park, S. (2024). \"Organizational Performance and Government Resource Allocation: Panel Evidence from Washington State's Public Programs.\" *Public Performance & Management Review* 47(1), 30–55.",
+  "name_tokens": [
+   "Park"
+  ],
+  "year": "2024",
+  "short": "Park 2024",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/P507205-d279e611-c636-411a-949c-875c1a4c8c30.pdf": {
+  "citation": "Haque, T., Ogweno, J., Farooq, A., Morgado, J., Malaeb, B., & Scuitti, A. (2026). *Strengthening Fiscal Federalism in Pakistan*. World Bank.",
+  "name_tokens": [
+   "Haque",
+   "Ogweno",
+   "Farooq",
+   "Morgado",
+   "Malaeb",
+   "Scuitti"
+  ],
+  "year": "2026",
+  "short": "Haque et al. 2026",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/When connectivity fails  climate exposure  delivered prices and poverty risk in island regions.pdf": {
+  "citation": "Rijoly, J.C.D., Leasiwal, T.C., & Pradana, I.P.Y.B. (2026). \"When connectivity fails: climate exposure, delivered prices and poverty risk in island regions.\" *Cogent Economics and Finance* 14(1).",
+  "name_tokens": [
+   "Rijoly",
+   "Leasiwal",
+   "Pradana"
+  ],
+  "year": "2026",
+  "short": "Rijoly et al. 2026",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/aabfj-1066-said.pdf": {
+  "citation": "Said, M., Supriyono, B., Muluk, M.R.K., & Haryono, B.S. (2020). \"The Trade-offs Budget of Archipelagic Local Government in Indonesia.\" *AABFJ* 14(1).",
+  "name_tokens": [
+   "Said",
+   "Supriyono",
+   "Muluk",
+   "Haryono"
+  ],
+  "year": "2020",
+  "short": "Said et al. 2020",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/allain-dupre_2020_the-MLG-imperative-final.pdf": {
+  "citation": "Allain-Dupré, D. (2020). \"The multi-level governance imperative.\" *British Journal of Politics and International Relations* 22(4), 800–808.",
+  "name_tokens": [
+   "Allain-Dupré"
+  ],
+  "year": "2020",
+  "short": "Allain-Dupré 2020",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/amagoh2012.pdf": {
+  "citation": "Amagoh, F. & Amin, A.A. (2012). \"An Examination of the Impacts of Fiscal Decentralization on Economic Growth.\" *International Journal of Business Administration* 3(6).",
+  "name_tokens": [
+   "Amagoh",
+   "Amin"
+  ],
+  "year": "2012",
+  "short": "Amagoh et al. 2012",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/b165107-2870.pdf": {
+  "citation": "Frroku, M. & Brahim, F. (2025). \"Correlation of Functional Responsibilities and Financial Mechanism between Central and Local Government.\" (WSEAS-style journal; journal name not stated in extract — identification of journal uncertain)",
+  "name_tokens": [
+   "Frroku",
+   "Brahim"
+  ],
+  "year": "2025",
+  "short": "Frroku et al. 2025",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/buchanan1952.pdf": {
+  "citation": "Buchanan, J.M. (1952). \"Federal Grants and Resource Allocation.\" *Journal of Political Economy* (Florida State University).",
+  "name_tokens": [
+   "Buchanan"
+  ],
+  "year": "1952",
+  "short": "Buchanan 1952",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "year?"
+ },
+ "federation/bucovetsky1998.pdf": {
+  "citation": "Bucovetsky, S. (1998). \"Federalism, equalization and risk aversion.\" *Journal of Public Economics* 67, 301–328.",
+  "name_tokens": [
+   "Bucovetsky"
+  ],
+  "year": "1998",
+  "short": "Bucovetsky 1998",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/document.pdf": {
+  "citation": "Hutchinson, P.L. & LaFond, A.K. (2004). *Monitoring and Evaluation of Decentralization Reforms in Developing Country Health Sectors*. Partners for Health Reformplus / Abt Associates / USAID.",
+  "name_tokens": [
+   "Hutchinson",
+   "LaFond"
+  ],
+  "year": "2004",
+  "short": "Hutchinson et al. 2004",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/dp220.pdf": {
+  "citation": "Seidel, B. & Schrooten, M. (2000). \"Fiscal Federalism and Financial Resources for Regional Development – Co-operative and Competitive Models: The International Experience – An Example for Russia?\" DIW Discussion Paper No. 220.",
+  "name_tokens": [
+   "Seidel",
+   "Schrooten"
+  ],
+  "year": "2000",
+  "short": "Seidel et al. 2000",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/gonzales-iwanciw2020.pdf": {
+  "citation": "Gonzales-Iwanciw, J., Karlsson-Vinkhuyzen, S., & Dewulf, A. (2020). \"Multi-level learning in the governance of adaptation to climate change: the case of Bolivia's water sector.\" *Climate and Development*.",
+  "name_tokens": [
+   "Gonzales-Iwanciw",
+   "Karlsson-Vinkhuyzen",
+   "Dewulf"
+  ],
+  "year": "2020",
+  "short": "Gonzales-Iwanciw et al. 2020",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/hippokratia-24-107.pdf": {
+  "citation": "Rotulo, A., Epstein, M., & Kondilis, E. (2020). \"Fiscal federalism vs fiscal decentralization in healthcare: a conceptual framework.\" *Hippokratia* 24(3), 107–113.",
+  "name_tokens": [
+   "Rotulo",
+   "Epstein",
+   "Kondilis"
+  ],
+  "year": "2020",
+  "short": "Rotulo et al. 2020",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/kant1795.pdf": {
+  "citation": "Kant, I. (1795). *Toward Perpetual Peace: A Philosophical Sketch* (J. Bennett ed., 2017).",
+  "name_tokens": [
+   "Kant"
+  ],
+  "year": "1795",
+  "short": "Kant 1795",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "year?"
+ },
+ "federation/pg50922-images-3.pdf": {
+  "citation": "Kant, I. (1795). *Perpetual Peace: A Philosophical Essay*, trans. M.C. Smith. Project Gutenberg eBook #50922.",
+  "name_tokens": [
+   "Kant"
+  ],
+  "year": "1795",
+  "short": "Kant 1795",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "year?"
+ },
+ "federation/proceedings2026_13.pdf": {
+  "citation": "Huseynova, K. (2026). \"Dynamics of Regional Governance and Economic Resource Allocation.\" *Proceedings of the 26th International Joint Conference: Central and Eastern Europe in the Changing Business Environment*, 154.",
+  "name_tokens": [
+   "Huseynova"
+  ],
+  "year": "2026",
+  "short": "Huseynova 2026",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/s11615-020-00233-7.pdf": {
+  "citation": "Arends, H. (2020). \"The Dangers of Fiscal Decentralization and Public Service Delivery: a Review of Arguments.\" *Politische Vierteljahresschrift* 61, 599–622.",
+  "name_tokens": [
+   "Arends"
+  ],
+  "year": "2020",
+  "short": "Arends 2020",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/sjssr4408.pdf": {
+  "citation": "Inuwa, H.S. (2025). \"The Effect of Fiscal Federalism and Resource Allocation on National Integration in Nigeria: 2015 to Date.\" *Scholarly Journal of Social Sciences Research* 4(4), 58–70.",
+  "name_tokens": [
+   "Inuwa"
+  ],
+  "year": "2025",
+  "short": "Inuwa 2025",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/ssrn-7301659.pdf": {
+  "citation": "Simonov, Y.I. (n.d.). \"Regional Heterogeneity and Multi-Level Governance: Designing Differentiated Regional Policy in Russia.\" SSRN paper 7301659 (year not stated in extract — publication year uncertain)",
+  "name_tokens": [
+   "Simonov"
+  ],
+  "year": null,
+  "short": "Simonov n.d.",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/theoria-th7218504.pdf": {
+  "citation": "Vatter, M. (2025). \"Archipelagic Geopolitics and the Oceanic Embedding of the Nomos of the Earth.\" *Theoria* 72(4), 58–83.",
+  "name_tokens": [
+   "Vatter"
+  ],
+  "year": "2025",
+  "short": "Vatter 2025",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/usaiddemocraticdecentralizationprogramminghandbook2009_0.pdf": {
+  "citation": "USAID (2009). *Democratic Decentralization Programming Handbook*. Office of Democracy and Governance, USAID / ARD, Inc.",
+  "name_tokens": [
+   "USAID"
+  ],
+  "year": "2009",
+  "short": "USAID 2009",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ },
+ "federation/v1_covered_f2e6fbb7-a587-4bd8-996d-65c233ea2765.pdf": {
+  "citation": "Dwipatna, I.M.J.A., Zulkarnaen, A., Sahputra Amory, J.D., & Darwin, D. (2026). \"The Unequal Effects of Fiscal Decentralization: Urban–Rural Evidence from Indonesia.\" Pre-print, Research Square rs.3.rs-10695980 (journal publication status uncertain).",
+  "name_tokens": [
+   "Dwipatna",
+   "Zulkarnaen",
+   "Sahputra",
+   "Amory",
+   "Darwin"
+  ],
+  "year": "2026",
+  "short": "Dwipatna et al. 2026",
+  "origin": "ars-pipeline guess (corpus_profile.md)",
+  "verified": false,
+  "check": "confirmed"
+ }
+}

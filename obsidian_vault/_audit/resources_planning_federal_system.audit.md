@@ -1,0 +1,43 @@
+---
+audited: 2026-12-06
+note: "[[resources_planning_federal_system]]"
+tool: vault-research/vault_corpus.py audit
+---
+# Audit - resources_planning_federal_system
+
+> Automated pass. Page numbers are PDF page indices. Statuses: VERIFIED = verbatim in corpus; CLOSE = ≥85% token match (typos/OCR); ALTERED = partly matches (wording changed inside quote marks); NOT_FOUND = not in any extracted PDF.
+
+| Metric | Value |
+|---|---|
+| Quotes checked | 0 |
+| Verified / Close | 0 / 0 |
+| Altered / Not found | 0 / 0 |
+| Misattributed / Spliced across sources | 0 / 0 |
+| Distinct corpus sources used | 0 |
+| Most-used source (share) | - |
+| Author-year cites not in corpus | - |
+| Cites with year mismatch | - |
+| Claim lines with no citation (heuristic) | 0 |
+| External/unverified markers | 0 |
+| Certainty vs hedge words | 0 vs 0 |
+| Country mentions | - |
+
+## Problem quotes (fix first)
+
+_None._
+
+
+## Verified quotes
+
+_None._
+
+## Author-year citations
+
+
+## Claims without a citation on the same line (heuristic - review)
+
+_None._
+
+## Reviewer assessment
+
+_Not yet reviewed. Apply references/bias_checklist.md and record findings here._

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "algorithm_study/Summary of the Algorithmic Approach.md",
+                "file": "_audit/federation_study__Chance of Economic Development With Federation Resources Planning.audit.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Summary of the Algorithmic Approach"
+              "title": "federation_study__Chance of Economic Development With Federation Resources Planning.audit"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "algorithm_study/Algorithmic Bottlenecks and NP-Hard Problems.md",
+                "file": "algorithm_study/Algorithmic Bottlenecks and NP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Algorithmic Bottlenecks and NP-Hard Problems"
+              "title": "Algorithmic Bottlenecks and NP"
             }
           }
         ]
@@ -212,33 +212,34 @@
   },
   "active": "ed5c264606ca70df",
   "lastOpenFiles": [
+    "_audit/algorithm_study__Heuristics and Genetic Algorithms.audit.md",
+    "algorithm_study/Go Integration Strategy.md",
+    "algorithm_study/Network Flow Algorithms.md",
+    "federation_study/Future Improvement.md",
+    "federation_study/How Geographical Problems Pushed For Federation.md",
     "algorithm_study/Spatial and Location-Allocation Models.md",
-    "algorithm_study/Summary of the Algorithmic Approach.md",
-    "algorithm_study/Svelte Visualization Data Contract.md",
-    "algorithm_study/Synthetic Data Generation.md",
-    "Federation Research/Future Improvement.md",
+    "algorithm_study/Graph Modeling with NetworkX.md",
+    "algorithm_study/Future Model Improvements.md",
+    "algorithm_study/Mixed-Integer Linear Programming.md",
+    "federation_study/Introduction.md",
+    "_audit/_SUMMARY.md",
+    "_audit/resources_planning_federal_system.audit.md",
+    "_audit/federation_study__What is Resources Planning.audit.md",
+    "_audit/federation_study__What is Federation.audit.md",
+    "_audit/federation_study__Translating Political Constraints to Algorithmic Rules.audit.md",
+    "_audit/federation_study__Tradeoff With The Federation Resources Planning.audit.md",
+    "_audit/federation_study__Systemic Risks & Failure Modes in Developing Federations.audit.md",
+    "_audit/federation_study__Summary.audit.md",
+    "_audit/federation_study__Mechanisms of Federal Resource Distribution.audit.md",
+    "_audit/federation_study__Introduction.audit.md",
+    "_audit/federation_study__How Geographical Problems Pushed For Federation.audit.md",
+    "_audit/federation_study__How Federation Resources Planning Affected Archipelagos Nation.audit.md",
+    "_audit/federation_study__Future Improvement.audit.md",
+    "_audit/federation_study__Chance of Economic Development With Federation Resources Planning.audit.md",
+    "_audit/algorithm_study__What is Operations Research.audit.md",
+    "_audit/algorithm_study__What is LP, Why is That Matter.audit.md",
+    "_audit",
     "Federation Research",
-    "algorithm_study/Vector Math with NumPy.md",
-    "algorithm_study/What is LP, Why is That Matter.md",
-    "algorithm_study/What is Operations Research.md",
-    "algorithm_study/Algorithmic Bottlenecks and NP-Hard Problems.md",
-    "federation_study/What is Resources Planning.md",
-    "Federation Research/What is Resources Planning.md",
-    "Federation Research/Translating Political Constraints to Algorithmic Rules.md",
-    "federation_study/What is Federation.md",
-    "federation_study/Chance of Economic Development With Federation Resources Planning.md",
-    "federation_study/Summary.md",
-    "federation_study/Systemic Risks & Failure Modes in Developing Federations.md",
-    "federation_study/Tradeoff With The Federation Resources Planning.md",
-    "federation_study/Translating Political Constraints to Algorithmic Rules.md",
-    "resources_planning_federal_system.md",
-    "federation_study/Mechanisms of Federal Resource Distribution.md",
-    "federation_study/How Federation Resources Planning Affected Archipelagos Nation.md",
-    "Model Research/What is LSP, Why is That Matter.md",
-    "Model Research/Resource Allocation with PuLP.md",
-    "Model Research/Network Flow Algorithms.md",
-    "Model Research/Operations Research vs Machine Learning.md",
-    "Model Research/What is Operations Research.md",
     "Journals/decentralizaiton/Rethinking-Decentralization-in-Developing-Countries.pdf",
     "Journals/decentralizaiton/multi-page.pdf",
     "Journals/federation/641503.pdf",
@@ -246,7 +247,6 @@
     "Journals/decentralizaiton/Balooni_214501.pdf",
     "Journals/decentralizaiton/multi0page.pdf",
     "Journals/decentralizaiton/multi0page (1).pdf",
-    "Journals/decentralizaiton/9789264302488-en.pdf",
-    "Journals/decentralizaiton/ALLGEMEIN-Lit-1999-Oates-An-Essay-on-Fiscal-Federalism.pdf"
+    "Journals/decentralizaiton/9789264302488-en.pdf"
   ]
 }
