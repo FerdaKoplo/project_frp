@@ -1,0 +1,160 @@
+{
+  "dataset_id": "indonesia_archipelago_8prov_2025",
+  "description": "Semi-empirical 8-province Indonesian archipelagic benchmark: fiscal ratios and water shares from published corpus sources; outer-island nodes and solver scenario parameters explicitly labeled.",
+  "provenance": {
+    "fiscal_ratios": "Anisyah et al. (2026), Jurnal Interprof 12(2), Table 1 (pdf p. 7) and Table 3 (pdf p. 8) [journals/federation/3377-Article Text-11994-1-10-20260813.pdf]",
+    "water_shares": "Simandjuntak (2018), ISEAS Perspective 2018(10), p. 2 [journals/federation/ISEAS_Perspective_2018_10@50.pdf]",
+    "cost_synthesis": "van Willigen (2023), Wageningen MSc, p. 27 (detour factor 1.2, return trip x2, fixed trip cost) [journals/algorithm/multicommodity_capacitated_discrete_locationalloc-groen_kennisnet_640256.pdf]",
+    "scenario_note": "Pool size, effort_weight, facility capacities, and outer-island demand weights are synthetic scenario parameters for mechanism and alpha-sweep testing."
+  },
+  "parameters": {
+    "pool": 100.0,
+    "alpha": 0.6,
+    "effort_weight": 0.15,
+    "cap_std": 1.0,
+    "floor_share": 0.04,
+    "max_share": 0.28,
+    "detour_factor": 1.2,
+    "cost_per_km": 0.35,
+    "fixed_port_cost": 50.0,
+    "return_trip_multiplier": 2.0,
+    "p_facilities": 4,
+    "service_radius_km": 600.0
+  },
+  "provinces": [
+    {
+      "id": "babel",
+      "name": "Kep. Bangka Belitung",
+      "capital": "Pangkalpinang",
+      "lat": -2.1316,
+      "lon": 106.1169,
+      "empirical": {
+        "water_share_pct": 76.0,
+        "self_reliance_pct": {"2023": 67.26, "2024": 60.73, "2025": 59.82},
+        "transfer_dependency_pct": {"2023": 59.79, "2024": 62.22, "2025": 62.57}
+      },
+      "priority_rank": 6
+    },
+    {
+      "id": "kepri",
+      "name": "Kep. Riau",
+      "capital": "Tanjungpinang",
+      "lat": 0.9186,
+      "lon": 104.4550,
+      "empirical": {
+        "water_share_pct": 96.0,
+        "self_reliance_pct": {"2023": 75.46, "2024": 100.20, "2025": 87.95},
+        "transfer_dependency_pct": {"2023": 56.80, "2024": 49.93, "2025": 53.18}
+      },
+      "priority_rank": 3
+    },
+    {
+      "id": "ntb",
+      "name": "Nusa Tenggara Barat",
+      "capital": "Mataram",
+      "lat": -8.5833,
+      "lon": 116.1167,
+      "empirical": {
+        "water_share_pct": 85.0,
+        "self_reliance_pct": {"2023": 89.11, "2024": 96.11, "2025": 81.66},
+        "transfer_dependency_pct": {"2023": 52.85, "2024": 50.25, "2025": 53.60}
+      },
+      "priority_rank": 5
+    },
+    {
+      "id": "ntt",
+      "name": "Nusa Tenggara Timur",
+      "capital": "Kupang",
+      "lat": -10.1772,
+      "lon": 123.6070,
+      "empirical": {
+        "water_share_pct": 88.0,
+        "self_reliance_pct": {"2023": 43.27, "2024": 42.94, "2025": 43.48},
+        "transfer_dependency_pct": {"2023": 69.75, "2024": 69.92, "2025": 66.51}
+      },
+      "priority_rank": 2
+    },
+    {
+      "id": "sulut",
+      "name": "Sulawesi Utara",
+      "capital": "Manado",
+      "lat": 1.4748,
+      "lon": 124.8421,
+      "empirical": {
+        "water_share_pct": 79.0,
+        "self_reliance_pct": {"2023": 68.20, "2024": 71.36, "2025": 69.62},
+        "transfer_dependency_pct": {"2023": 59.43, "2024": 58.34, "2025": 58.94}
+      },
+      "priority_rank": 7
+    },
+    {
+      "id": "sultra",
+      "name": "Sulawesi Tenggara",
+      "capital": "Kendari",
+      "lat": -3.9985,
+      "lon": 122.5130,
+      "empirical": {
+        "water_share_pct": 72.0,
+        "self_reliance_pct": {"2023": 52.54, "2024": 50.25, "2025": 54.52},
+        "transfer_dependency_pct": {"2023": 65.52, "2024": 66.54, "2025": 64.71}
+      },
+      "priority_rank": 8
+    },
+    {
+      "id": "maluku",
+      "name": "Maluku",
+      "capital": "Ambon",
+      "lat": -3.6954,
+      "lon": 128.1814,
+      "empirical": {
+        "water_share_pct": 93.0,
+        "self_reliance_pct": {"2023": 26.42, "2024": 26.85, "2025": 29.91},
+        "transfer_dependency_pct": {"2023": 79.09, "2024": 78.71, "2025": 76.97}
+      },
+      "priority_rank": 1
+    },
+    {
+      "id": "malut",
+      "name": "Maluku Utara",
+      "capital": "Sofifi",
+      "lat": 0.7893,
+      "lon": 127.3836,
+      "empirical": {
+        "water_share_pct": 91.0,
+        "self_reliance_pct": {"2023": 33.87, "2024": 38.22, "2025": 55.31},
+        "transfer_dependency_pct": {"2023": 74.69, "2024": 72.35, "2025": 63.95}
+      },
+      "priority_rank": 4
+    }
+  ],
+  "facilities": [
+    {"id": "port-pangkalpinang", "name": "Pangkalpinang", "province_id": "babel", "lat": -2.1316, "lon": 106.1169, "capacity": 4, "predefined": 0},
+    {"id": "port-batam", "name": "Batam", "province_id": "kepri", "lat": 1.0456, "lon": 104.0305, "capacity": 4, "predefined": 1},
+    {"id": "port-mataram", "name": "Mataram", "province_id": "ntb", "lat": -8.5833, "lon": 116.1167, "capacity": 4, "predefined": 0},
+    {"id": "port-kupang", "name": "Kupang", "province_id": "ntt", "lat": -10.1772, "lon": 123.6070, "capacity": 5, "predefined": 0},
+    {"id": "port-manado", "name": "Manado", "province_id": "sulut", "lat": 1.4748, "lon": 124.8421, "capacity": 5, "predefined": 0},
+    {"id": "port-kendari", "name": "Kendari", "province_id": "sultra", "lat": -3.9985, "lon": 122.5130, "capacity": 4, "predefined": 0},
+    {"id": "port-ambon", "name": "Ambon", "province_id": "maluku", "lat": -3.6954, "lon": 128.1814, "capacity": 6, "predefined": 1},
+    {"id": "port-ternate", "name": "Ternate", "province_id": "malut", "lat": 0.7893, "lon": 127.3836, "capacity": 4, "predefined": 0}
+  ],
+  "islands": [
+    {"id": "pangkalpinang", "name": "Bangka (Pangkalpinang)", "province_id": "babel", "lat": -2.1316, "lon": 106.1169, "demand": 1.0},
+    {"id": "tanjungpandan", "name": "Belitung (Tanjungpandan)", "province_id": "babel", "lat": -2.7419, "lon": 107.6386, "demand": 1.0},
+    {"id": "tanjungpinang", "name": "Bintan (Tanjungpinang)", "province_id": "kepri", "lat": 0.9186, "lon": 104.4550, "demand": 1.0},
+    {"id": "natuna", "name": "Natuna (Ranai)", "province_id": "kepri", "lat": 3.9444, "lon": 108.3878, "demand": 1.0},
+    {"id": "mataram", "name": "Lombok (Mataram)", "province_id": "ntb", "lat": -8.5833, "lon": 116.1167, "demand": 1.0},
+    {"id": "bima", "name": "Sumbawa (Bima)", "province_id": "ntb", "lat": -8.4601, "lon": 118.7267, "demand": 1.0},
+    {"id": "kupang", "name": "Timor (Kupang)", "province_id": "ntt", "lat": -10.1772, "lon": 123.6070, "demand": 1.0},
+    {"id": "maumere", "name": "Flores (Maumere)", "province_id": "ntt", "lat": -8.6197, "lon": 122.2125, "demand": 1.0},
+    {"id": "waingapu", "name": "Sumba (Waingapu)", "province_id": "ntt", "lat": -9.6571, "lon": 120.2641, "demand": 1.0},
+    {"id": "manado", "name": "Sulut (Manado)", "province_id": "sulut", "lat": 1.4748, "lon": 124.8421, "demand": 1.0},
+    {"id": "tahuna", "name": "Sangihe (Tahuna)", "province_id": "sulut", "lat": 3.6095, "lon": 125.4954, "demand": 1.0},
+    {"id": "kendari", "name": "Kendari", "province_id": "sultra", "lat": -3.9985, "lon": 122.5130, "demand": 1.0},
+    {"id": "baubau", "name": "Buton (Baubau)", "province_id": "sultra", "lat": -5.4667, "lon": 122.6167, "demand": 1.0},
+    {"id": "ambon", "name": "Ambon", "province_id": "maluku", "lat": -3.6954, "lon": 128.1814, "demand": 1.0},
+    {"id": "tual", "name": "Kei (Tual)", "province_id": "maluku", "lat": -5.6305, "lon": 132.7510, "demand": 1.0},
+    {"id": "saumlaki", "name": "Tanimbar (Saumlaki)", "province_id": "maluku", "lat": -7.9776, "lon": 131.3005, "demand": 1.0},
+    {"id": "sofifi", "name": "Halmahera (Sofifi)", "province_id": "malut", "lat": 0.7893, "lon": 127.3836, "demand": 1.0},
+    {"id": "morotai", "name": "Morotai (Daruba)", "province_id": "malut", "lat": 2.0462, "lon": 128.2994, "demand": 1.0}
+  ]
+}

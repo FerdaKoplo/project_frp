@@ -68,3 +68,6 @@ Thumbs.db
 # vault-research corpus cache (regenerable)
 .corpus/text/
 .corpus/manifest.json
+
+# Office temporary lock files
+~$*
