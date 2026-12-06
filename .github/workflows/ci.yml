@@ -1,0 +1,88 @@
+name: Code Quality (API & Adapter)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "app/api/**"
+      - "app/adapter/**"
+      - "json_data/**"
+      - ".github/workflows/ci.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "app/api/**"
+      - "app/adapter/**"
+      - "json_data/**"
+      - ".github/workflows/ci.yml"
+  workflow_dispatch:
+
+jobs:
+  api-quality:
+    name: Python API (Ruff & Pytest)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app/api
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "app/api/requirements.txt"
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip && pip install -r requirements.txt
+
+      - name: Ruff lint
+        run: ruff check .
+
+      - name: Ruff format check
+        run: ruff format --check .
+
+      - name: Run unit tests
+        run: pytest -v
+
+  adapter-quality:
+    name: Go Adapter (gofmt, vet, lint, test, build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app/adapter
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: app/adapter/go.mod
+          cache-dependency-path: app/adapter/go.mod
+
+      - name: Check formatting (gofmt)
+        run: |
+          unformatted=$(gofmt -l .)
+          if [ -n "$unformatted" ]; then
+            echo "Unformatted Go files:"
+            echo "$unformatted"
+            exit 1
+          fi
+
+      - name: Go vet
+        run: go vet ./...
+
+      - name: golangci-lint
+        uses: golangci/golangci-lint-action@v6
+        with:
+          version: v1.64
+          working-directory: app/adapter
+
+      - name: Go test
+        run: go test -race -v ./...
+
+      - name: Go build
+        run: CGO_ENABLED=0 go build -v ./...

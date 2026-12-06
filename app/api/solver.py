@@ -10,6 +10,7 @@ Layer 2 (Service/Facility Siting MILP):
     van Willigen (2023) sea-route cost synthesis (detour factor, return leg,
     fixed port cost) using PuLP + CBC.
 """
+
 from __future__ import annotations
 
 import hashlib
@@ -34,7 +35,9 @@ def haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     return 2.0 * r * math.asin(math.sqrt(a))
 
 
-def compute_province_indices(provinces: list[dict[str, Any]], cap_std: float = 1.0) -> list[dict[str, Any]]:
+def compute_province_indices(
+    provinces: list[dict[str, Any]], cap_std: float = 1.0
+) -> list[dict[str, Any]]:
     """Derive normalized need, capacity, capacity_gap, and effort from empirical data."""
     rows = []
     n_prov = max(len(provinces), 1)
@@ -55,15 +58,17 @@ def compute_province_indices(provinces: list[dict[str, Any]], cap_std: float = 1
         # Bounded priority weight in [1.0, 2.0] to preserve ranking without scaling issues (Israel & Lund 1999).
         priority_weight = round(1.0 + (n_prov - rank) / max(n_prov - 1, 1), 4)
 
-        rows.append({
-            "id": prov["id"],
-            "name": prov["name"],
-            "need": need,
-            "capacity": capacity,
-            "capacity_gap": capacity_gap,
-            "effort": effort,
-            "priority_weight": priority_weight,
-        })
+        rows.append(
+            {
+                "id": prov["id"],
+                "name": prov["name"],
+                "need": need,
+                "capacity": capacity,
+                "capacity_gap": capacity_gap,
+                "effort": effort,
+                "priority_weight": priority_weight,
+            }
+        )
     return rows
 
 
@@ -76,13 +81,17 @@ def solve_layer1_lp(
     max_share: float = 0.28,
 ) -> tuple[list[dict[str, Any]], str]:
     """Solve the Layer 1 federal transfer allocation LP for a given alpha."""
-    scores = np.array([
-        max(
-            0.05,
-            alpha * r["need"] + (1.0 - alpha) * r["capacity_gap"] - effort_weight * r["effort"],
-        )
-        for r in indices
-    ])
+    scores = np.array(
+        [
+            max(
+                0.05,
+                alpha * r["need"]
+                + (1.0 - alpha) * r["capacity_gap"]
+                - effort_weight * r["effort"],
+            )
+            for r in indices
+        ]
+    )
     targets = pool * (scores / scores.sum())
 
     floor_val = floor_share * pool
@@ -101,8 +110,7 @@ def solve_layer1_lp(
 
     # Objective: minimize priority-weighted absolute deviation from target formula (AIMMS 1993; Israel & Lund 1999)
     prob += pulp.lpSum(
-        r["priority_weight"] * d_minus[r["id"]] + d_plus[r["id"]]
-        for r in indices
+        r["priority_weight"] * d_minus[r["id"]] + d_plus[r["id"]] for r in indices
     )
 
     # C1: Fixed total transfer pool
@@ -119,15 +127,17 @@ def solve_layer1_lp(
     allocations = []
     for r in indices:
         pid = r["id"]
-        allocations.append({
-            "province": pid,
-            "name": r["name"],
-            "T": round(float(pulp.value(t_vars[pid])), 4),
-            "need": r["need"],
-            "capacity": r["capacity"],
-            "effort": r["effort"],
-            "capacity_gap": r["capacity_gap"],
-        })
+        allocations.append(
+            {
+                "province": pid,
+                "name": r["name"],
+                "T": round(float(pulp.value(t_vars[pid])), 4),
+                "need": r["need"],
+                "capacity": r["capacity"],
+                "effort": r["effort"],
+                "capacity_gap": r["capacity_gap"],
+            }
+        )
     return allocations, status
 
 
@@ -148,11 +158,12 @@ def solve_layer2_milp(
     prob = pulp.LpProblem("layer2_p_median_archipelago", pulp.LpMinimize)
 
     y_vars = {
-        f["id"]: pulp.LpVariable(f"Y_{f['id']}", cat=pulp.LpBinary)
-        for f in facilities
+        f["id"]: pulp.LpVariable(f"Y_{f['id']}", cat=pulp.LpBinary) for f in facilities
     }
     x_vars = {
-        (isl["id"], fac["id"]): pulp.LpVariable(f"X_{isl['id']}_{fac['id']}", cat=pulp.LpBinary)
+        (isl["id"], fac["id"]): pulp.LpVariable(
+            f"X_{isl['id']}_{fac['id']}", cat=pulp.LpBinary
+        )
         for isl in islands
         for fac in facilities
     }
@@ -162,26 +173,35 @@ def solve_layer2_milp(
     for isl in islands:
         for fac in facilities:
             d_km = haversine_km(isl["lat"], isl["lon"], fac["lat"], fac["lon"])
-            trip_cost = d_km * detour * cost_per_km * return_mult + (0.0 if d_km < 1.0 else fixed_port)
+            trip_cost = d_km * detour * cost_per_km * return_mult + (
+                0.0 if d_km < 1.0 else fixed_port
+            )
             dist_cache[(isl["id"], fac["id"])] = d_km
             cost_cache[(isl["id"], fac["id"])] = trip_cost
 
     # (1) Minimize need-weighted transport cost across all islands
     prob += pulp.lpSum(
-        prov_need_map.get(isl["province_id"], 1.0) * isl.get("demand", 1.0) * cost_cache[(isl["id"], fac["id"])] * x_vars[(isl["id"], fac["id"])]
+        prov_need_map.get(isl["province_id"], 1.0)
+        * isl.get("demand", 1.0)
+        * cost_cache[(isl["id"], fac["id"])]
+        * x_vars[(isl["id"], fac["id"])]
         for isl in islands
         for fac in facilities
     )
 
     # (2) Every island assigned to exactly one facility
     for isl in islands:
-        prob += pulp.lpSum(x_vars[(isl["id"], fac["id"])] for fac in facilities) == 1, f"assign_{isl['id']}"
+        prob += (
+            pulp.lpSum(x_vars[(isl["id"], fac["id"])] for fac in facilities) == 1,
+            f"assign_{isl['id']}",
+        )
 
     # (3) & (5) Capacity and open-before-assign
     for fac in facilities:
         fid = fac["id"]
         prob += (
-            pulp.lpSum(x_vars[(isl["id"], fid)] for isl in islands) <= fac["capacity"] * y_vars[fid],
+            pulp.lpSum(x_vars[(isl["id"], fid)] for isl in islands)
+            <= fac["capacity"] * y_vars[fid],
             f"cap_{fid}",
         )
         for isl in islands:
@@ -198,7 +218,11 @@ def solve_layer2_milp(
     prob.solve(pulp.PULP_CBC_CMD(msg=False))
     status = pulp.LpStatus[prob.status].lower()
 
-    opened = [fac["id"] for fac in facilities if round(float(pulp.value(y_vars[fac["id"]]))) == 1]
+    opened = [
+        fac["id"]
+        for fac in facilities
+        if round(float(pulp.value(y_vars[fac["id"]]))) == 1
+    ]
     assignments = []
     covered = 0
     for isl in islands:
@@ -208,14 +232,16 @@ def solve_layer2_milp(
                 d_km = dist_cache[(isl["id"], fac["id"])]
                 if d_km <= radius_km:
                     covered += 1
-                assignments.append({
-                    "facility": fac["id"],
-                    "island": isl["id"],
-                    "province": isl["province_id"],
-                    "distance_km": round(d_km, 2),
-                    "cost": round(cost_cache[(isl["id"], fac["id"])], 2),
-                    "X_ij": 1,
-                })
+                assignments.append(
+                    {
+                        "facility": fac["id"],
+                        "island": isl["id"],
+                        "province": isl["province_id"],
+                        "distance_km": round(d_km, 2),
+                        "cost": round(cost_cache[(isl["id"], fac["id"])], 2),
+                        "X_ij": 1,
+                    }
+                )
                 break
 
     coverage = round(covered / max(len(islands), 1), 4)
@@ -255,11 +281,13 @@ def compute_frontier(
         # Specifically: share of transfers going to provinces weighted by self-reliance effort
         efficiency = float(np.dot(t_vec, eff_vec) / pool)
 
-        frontier.append({
-            "alpha": a_val,
-            "equity": round(equity, 4),
-            "efficiency": round(efficiency, 4),
-        })
+        frontier.append(
+            {
+                "alpha": a_val,
+                "equity": round(equity, 4),
+                "efficiency": round(efficiency, 4),
+            }
+        )
     return frontier
 
 
@@ -305,7 +333,11 @@ def solve_instance(data: dict[str, Any], sweep_steps: int = 11) -> dict[str, Any
     )
 
     elapsed_ms = round((time.perf_counter() - t0) * 1000.0, 2)
-    status = "optimal" if l1_status == "optimal" and l2_status == "optimal" else f"{l1_status}/{l2_status}"
+    status = (
+        "optimal"
+        if l1_status == "optimal" and l2_status == "optimal"
+        else f"{l1_status}/{l2_status}"
+    )
 
     return {
         "run_id": str(uuid.uuid4()),
@@ -326,6 +358,8 @@ def solve_instance(data: dict[str, Any], sweep_steps: int = 11) -> dict[str, Any
 
 
 if __name__ == "__main__":
-    default_path = Path(__file__).resolve().parents[2] / "json_data" / "archipelago_8prov.json"
+    default_path = (
+        Path(__file__).resolve().parents[2] / "json_data" / "archipelago_8prov.json"
+    )
     instance = json.loads(default_path.read_text(encoding="utf-8"))
     print(json.dumps(solve_instance(instance), indent=2))

@@ -18,7 +18,9 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-BENCHMARK_PATH = Path(__file__).resolve().parents[2] / "json_data" / "archipelago_8prov.json"
+BENCHMARK_PATH = (
+    Path(__file__).resolve().parents[2] / "json_data" / "archipelago_8prov.json"
+)
 
 
 class SolveRequest(BaseModel):
@@ -42,7 +44,9 @@ def run_benchmark(alpha: float | None = None):
     data = json.loads(BENCHMARK_PATH.read_text(encoding="utf-8"))
     if alpha is not None:
         if not 0.0 <= alpha <= 1.0:
-            raise HTTPException(status_code=422, detail="alpha must be between 0.0 and 1.0")
+            raise HTTPException(
+                status_code=422, detail="alpha must be between 0.0 and 1.0"
+            )
         data["parameters"]["alpha"] = alpha
     return solve_instance(data)
 

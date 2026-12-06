@@ -9,7 +9,9 @@ import (
 func main() {
 	http.HandleFunc("/api/health", func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Content-Type", "application/json")
-		fmt.Fprint(w, `{"status":"healthy","service":"adapter"}`)
+		if _, err := fmt.Fprint(w, `{"status":"healthy","service":"adapter"}`); err != nil {
+			log.Printf("health write error: %v", err)
+		}
 	})
 
 	log.Println("adapter listening on :8001")

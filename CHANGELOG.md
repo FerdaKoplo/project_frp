@@ -1,3 +1,4 @@
+2026-12-06 12:43 - commit 029c31b - feat(api): add 8-province archipelagic dataset, PuLP solver, and draft docx
 2026-12-06 01:29 - commit 36fc723 - feat(vault): add vault-research skill, verify citations, and add Indonesian translations
 2026-11-01 00:25 - commit 52370e6 - little update in obsidian vault
 2026-10-29 21:04 - commit 1bc3481 - chore : move .md logs in root folder

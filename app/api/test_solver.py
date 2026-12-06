@@ -6,7 +6,9 @@ from fastapi.testclient import TestClient
 from main import app
 from solver import solve_instance
 
-BENCHMARK_PATH = Path(__file__).resolve().parents[2] / "json_data" / "archipelago_8prov.json"
+BENCHMARK_PATH = (
+    Path(__file__).resolve().parents[2] / "json_data" / "archipelago_8prov.json"
+)
 client = TestClient(app)
 
 
